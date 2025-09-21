@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Futbolcu Kim - Tahmin Oyunu</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <button id="theme-toggle" class="theme-toggle">
+        <i class="fas fa-sun"></i>
+    </button>
+    
+    <h1 class="main-title"><i>Football Quiz by Arda Gökay</i></h1>
+
+    <div class="background-animation"></div>
+
+    <div class="game-container">
+        
+        <div id="introScreen" class="screen">
+            <h1>Futbolcu Kim?</h1>
+            <p>Gizli futbolcuyu ipuçlarından yararlanarak tahmin et!</p>
+            <div class="input-container">
+                <input type="text" id="playerNameInput" placeholder="Adını gir...">
+                <button id="startNameButton">Başla</button>
+            </div>
+        </div>
+        
+        <div id="startScreen" class="screen hidden">
+            <h1 id="welcomeMessage"></h1>
+            <button id="startButton">Oyuna Başla</button>
+        </div>
+
+        <div id="gameScreen" class="screen hidden">
+            <div class="header">
+                <h1 id="playerNameDisplay"></h1>
+            </div>
+
+            <div class="info-container">
+                <div class="score-board">
+                    <span class="score correct">Doğru: <span id="correctScore">0</span></span>
+                    <span class="score incorrect">Yanlış: <span id="incorrectScore">0</span></span>
+                </div>
+                <p id="playersLeft">Kalan Oyuncu: 50</p>
+                <div class="timer-container">
+                    Süre: <span id="timer">00:00</span>
+                </div>
+            </div>
+
+            <div class="card-grid">
+                </div>
+            
+            <button id="skipButton" class="skip-button">Geç</button>
+        </div>
+
+        <div id="popup" class="popup-container hidden">
+            <div class="popup-content">
+                <span class="close-btn" id="closeButton">&times;</span>
+                <p id="popupMessage"></p>
+                <p id="popupTime"></p>
+                <button id="restartButton" class="restart-button">Tekrar Dene</button>
+            </div>
+        </div>
+    </div>
+    
+    <div class="leaderboard" id="leaderboard">
+        <h3>En Hızlı Tahminciler</h3>
+        <ol id="leaderboardList"></ol>
+    </div>
+
+    <div class="ad-area left-ad">
+        <p>Reklam Alanı</p>
+    </div>
+    
+    <div class="ad-area right-ad">
+        <p>Reklam Alanı</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
